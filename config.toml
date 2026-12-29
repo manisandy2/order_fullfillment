@@ -1,0 +1,7 @@
+[bluedart_zone_masters]
+
+namespace = "order_fulfillment"
+table_name = "bluedart_zone_masters"
+dbname = "bluedart_zone_masters"
+chunk_size = 1000
+memory_limit_mb = 3000
